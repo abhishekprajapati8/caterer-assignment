@@ -1,0 +1,69 @@
+[
+  {
+    "id": "1",
+    "name": "Spice Garden Catering",
+    "location": "Mumbai",
+    "pricePerPlate": 450,
+    "cuisines": [
+      "Indian",
+      "North Indian",
+      "Mughlai"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": "2",
+    "name": "Coastal Bites",
+    "location": "Chennai",
+    "pricePerPlate": 380,
+    "cuisines": [
+      "South Indian",
+      "Seafood"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": "3",
+    "name": "Royal Feast Events",
+    "location": "Delhi",
+    "pricePerPlate": 650,
+    "cuisines": [
+      "Indian",
+      "Continental",
+      "Chinese"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": "4",
+    "name": "Green Leaf Caterers",
+    "location": "Bangalore",
+    "pricePerPlate": 320,
+    "cuisines": [
+      "Vegetarian",
+      "South Indian"
+    ],
+    "rating": 4
+  },
+  {
+    "id": "5",
+    "name": "Punjabi Dhaba Catering",
+    "location": "Chandigarh",
+    "pricePerPlate": 500,
+    "cuisines": [
+      "Punjabi",
+      "North Indian"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": "1781612009048",
+    "name": "abhishek",
+    "location": "400601 - Thane, MAHARASHTRA",
+    "pricePerPlate": 555,
+    "cuisines": [
+      "5655"
+    ],
+    "rating": 2
+  }
+]
