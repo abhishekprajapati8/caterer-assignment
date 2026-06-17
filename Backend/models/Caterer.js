@@ -20,7 +20,8 @@ const catererSchema = new mongoose.Schema(
     },
     rating: {
       type: Number,
-      min: 1,
+      required: true,
+      min: 0,
       max: 5
     }
   },

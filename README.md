@@ -1,33 +1,26 @@
-# Catering Search Platform (Simple Version)
 
-## Folder Structure
+Project Name: P3 - Catering Search Platform
 
-```
-p3/
-├── Backend/
-│   ├── index.js          ← all API code in one file
-│   └── data/caterers.json
-└── Frontend/
-    └── src/
-        ├── main.jsx      ← app entry point
-        ├── api.js        ← fetch data from backend
-        ├── pages/Caterers.jsx
-        └── components/CatererCard.jsx
-```
+Backend:
+-config - db.js {database connection at local}
+- models - {contain how to store data in db =>schema}
+- index.js (all apis inside)
 
+Frontend:
+- src/main.jsx
+- src/api.js
+- src/pages/Caterers.jsx
+- src/components/CatererCard.jsx 
 ## How to Run
 
 **Terminal 1 - Backend:**
 ```bash
 cd Backend
 npm install
-npm run dev
-```
 
-**Terminal 2 - Frontend:**
-```bash
-cd Frontend
-npm install
+backend ..........
+npm start
+frontend............
 npm run dev
 ```
 

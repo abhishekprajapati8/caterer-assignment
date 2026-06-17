@@ -16,12 +16,10 @@ function Caterers() {
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
 
-  // Load caterers when page opens
   useEffect(() => {
     getCaterers().then(setCaterers);
   }, []);
 
-  // Filter by name and price
   const filtered = caterers.filter((c) => {
     const matchName = c.name.toLowerCase().includes(search.toLowerCase());
     const matchPrice = maxPrice === "" || c.pricePerPlate <= Number(maxPrice);
